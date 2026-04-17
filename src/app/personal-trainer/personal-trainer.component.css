@@ -1,0 +1,103 @@
+:host {
+  --red: #e60000;
+  --black-bg: #0a0a0a;
+  --card-bg: #1a1a1a;
+  --text-light: #f4f4f4;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--black-bg);
+  color: var(--text-light);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.text-red { color: var(--red); }
+
+/* Hero */
+.hero {
+  height: 80vh;
+  background: url('/assets/foto-hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.overlay {
+  background: linear-gradient(90deg, rgba(0,0,0,0.9) 30%, transparent);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; line-height: 1.1; }
+
+/* Botões */
+.btn-primary {
+  background-color: var(--red);
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+.btn-primary:hover { transform: scale(1.05); filter: brightness(1.2); }
+
+.btn-whatsapp {
+  display: inline-block;
+  background-color: #25d366;
+  color: white;
+  padding: 15px 40px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
+  margin-top: 20px;
+}
+
+/* Seção Sobre / Vídeo */
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+
+video {
+  width: 100%;
+  border-left: 5px solid var(--red);
+  box-shadow: 0 10px 30px rgba(230, 0, 0, 0.2);
+}
+
+/* Cards */
+.section-title { text-align: center; margin-bottom: 50px; font-size: 2.5rem; }
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 40px;
+  border-bottom: 3px solid transparent;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.card:hover {
+  border-bottom: 3px solid var(--red);
+  transform: translateY(-10px);
+  background: #222;
+}
+
+.card h3 { margin: 20px 0; color: var(--red); }
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero { text-align: center; }
+  .overlay { background: rgba(0,0,0,0.7); }
+}
