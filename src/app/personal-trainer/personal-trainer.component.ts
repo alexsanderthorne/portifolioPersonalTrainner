@@ -8,8 +8,8 @@ interface Servico {
 
 @Component({
   selector: 'app-personal-trainer',
-  standalone: true, // ADICIONE ISSO
-  imports: [CommonModule], // ADICIONE ISSO
+  standalone: true,
+  imports: [CommonModule],
   templateUrl: './personal-trainer.component.html',
   styleUrls: ['./personal-trainer.component.css']
 })

@@ -1,15 +1,37 @@
 <div class="landing-page">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <header class="hero">
-    <div class="overlay">
-      <div class="container">
-        <h1>TRANSFORME SUA <span class="text-red">MELHOR VERSÃO</span></h1>
-        <p>Treinamento exclusivo para mulheres que buscam performance e estética.</p>
-        <button (click)="scrollToSection('contato')" class="btn-primary">QUERO COMEÇAR AGORA</button>
-      </div>
+  <div class="container hero-grid">
+    <div class="hero-image">
+      <img src="r.jpg" alt="Personal Trainer" class="img-fluid">
     </div>
-  </header>
+
+    <div class="hero-text">
+      <h1>TRANSFORME SUA <span class="text-red">MELHOR VERSÃO</span></h1>
+      <p>Treinamento exclusivo para mulheres que buscam performance e estética através de um método validado.</p>
+      <button (click)="scrollToSection('contato')" class="btn-primary">QUERO COMEÇAR AGORA</button>
+    </div>
+  </div>
+</header>
 
   <section class="about" id="sobre">
+    <div class="container grid">
+      <div class="video-container">
+        <video controls poster="assets/thumb-video.jpg">
+          <source src="assets/video-treino.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos.
+        </video>
+      </div>
+      <div class="about-text">
+        <h2>MUITO ALÉM DO <span class="text-red">BÁSICO</span></h2>
+        <p>Como Personal Trainer exclusiva para mulheres, entendo as nuances do corpo feminino. Meu foco é entregar resultados reais através de treinos funcionais e musculação avançada.</p>
+        <ul>
+          <li>✔ Planejamento Individualizado</li>
+          <li>✔ Correção Biomecânica</li>
+          <li>✔ Foco em Definição e Queima de Gordura</li>
+        </ul>
+      </div>
+    </div>
     <div class="container grid">
       <div class="video-container">
         <video controls poster="assets/thumb-video.jpg">
@@ -43,10 +65,32 @@
   </section>
 
   <section class="cta-bottom" id="contato">
-    <div class="container text-center">
-      <h2>PRONTA PARA O PRÓXIMO NÍVEL?</h2>
-      <p>Agende sua aula experimental ou consultoria agora mesmo.</p>
-      <a href="https://wa.me/seunumeroaqui" target="_blank" class="btn-whatsapp">FALAR NO WHATSAPP</a>
+    <div class="container cta-grid">
+      
+      <div class="cta-left">
+        <h2>PRONTA PARA O PRÓXIMO NÍVEL?</h2>
+        <p class="cta-subtitle">Agende sua aula experimental ou consultoria agora mesmo.</p>
+        <a href="https://wa.me/5587999953837" target="_blank" class="btn-whatsapp">
+          <i class="bi bi-whatsapp"></i> FALAR NO WHATSAPP
+        </a>
+      </div>
+
+      <div class="cta-right">
+        <div class="info-card">
+          <span class="cref">CREF: 012652-G/PE</span>
+          
+          <ul class="services-list">
+            <li>🏋🏾‍♀️ Centro de Treinamento Moving Trainers</li>
+            <li>⚡️ Público Feminino</li>
+            <li>💪🏾 Consultoria Online | Personal Trainer</li>
+          </ul>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/rimathillapersonaltrainer" class="social-icon insta"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon kettlebell"><i class="fa-solid fa-dumbbell"></i></a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </div>
