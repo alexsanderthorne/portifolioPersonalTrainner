@@ -1,18 +1,59 @@
-<div class="landing-page">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <header class="hero">
-  <div class="container hero-grid">
-    <div class="hero-image">
-      <img src="r.jpg" alt="Personal Trainer" class="img-fluid">
+<header class="main-header">
+  <div class="container header-container">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo Personal" class="logo-img">
     </div>
-
-    <div class="hero-text">
-      <h1>TRANSFORME SUA <span class="text-red">MELHOR VERSÃO</span></h1>
-      <p>Treinamento exclusivo para mulheres que buscam performance e estética através de um método validado.</p>
-      <button (click)="scrollToSection('contato')" class="btn-primary">QUERO COMEÇAR AGORA</button>
-    </div>
+    
+    <button class="menu-toggle" (click)="toggleMenu()" aria-label="Abrir menu">
+      <div class="hamburger" [class.open]="isMenuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
   </div>
 </header>
+
+<nav class="sidebar" [class.active]="isMenuOpen">
+  <div class="sidebar-header">
+    <img src="assets/logo.png" alt="Logo Personal" class="logo-sidebar">
+    <button class="close-btn" (click)="toggleMenu()">&times;</button>
+  </div>
+
+  <ul class="nav-links">
+    <li><a (click)="scrollToSection('home')">Início</a></li>
+    <li><a (click)="scrollToSection('sobre')">Sobre Mim</a></li>
+    <li><a (click)="scrollToSection('servicos')">Especialidades</a></li>
+    <li><a (click)="scrollToSection('galeria')">Treinos</a></li>
+    <li><a (click)="scrollToSection('contato')">Contato</a></li>
+  </ul>
+
+  <div class="sidebar-footer">
+    <p>Siga-me nas redes</p>
+    <div class="social-mini">
+      <i class="bi bi-instagram"></i>
+      <i class="fa-solid fa-dumbbell"></i>
+    </div>
+  </div>
+</nav>
+
+<div class="menu-overlay" [class.active]="isMenuOpen" (click)="toggleMenu()"></div>
+
+<div class="landing-page" id="home">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-image">
+        <img src="r.jpg" alt="Personal Trainer" class="img-fluid">
+      </div>
+
+      <div class="hero-text">
+        <h1>TRANSFORME SUA <span class="text-red">MELHOR VERSÃO</span></h1>
+        <p>Treinamento exclusivo para mulheres que buscam performance e estética através de um método validado.</p>
+        <button (click)="scrollToSection('contato')" class="btn-primary">QUERO COMEÇAR AGORA</button>
+      </div>
+    </div>
+  </header>
 
   <section class="about" id="sobre">
     <div class="container grid">
@@ -64,6 +105,37 @@
     </div>
   </section>
 
+  <section class="workout-gallery" id="galeria">
+    <div class="container">
+      <h2 class="section-title">TREINOS EM <span class="text-red">FOCO</span></h2>
+      <p class="section-subtitle">Veja como transformamos dedicação em resultados reais todos os dias.</p>
+      
+      <div class="gallery-grid">
+        <div class="gallery-item" *ngFor="let foto of fotos">
+          <img [src]="foto.url" [alt]="foto.legenda">
+          <div class="gallery-overlay">
+            <span>{{ foto.legenda }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--<section class="testimonials" id="depoimentos">
+    <div class="container">
+      <h2 class="section-title">O QUE MINHAS ALUNAS DIZEM</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card" *ngFor="let t of depoimentos">
+          <p class="testimonial-text">"{{ t.texto }}"</p>
+          <div class="testimonial-author">
+            <img [src]="t.foto" alt="{{ t.nome }}" class="testimonial-photo">
+            <span>{{ t.nome }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    -->
+
   <section class="cta-bottom" id="contato">
     <div class="container cta-grid">
       
@@ -93,4 +165,5 @@
       </div>
     </div>
   </section>
+  
 </div>
