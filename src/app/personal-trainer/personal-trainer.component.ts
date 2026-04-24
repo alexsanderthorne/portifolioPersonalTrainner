@@ -63,12 +63,12 @@ export class PersonalTrainerComponent {
   }
 
   fotos: FotoTreino[] = [
-    { url: 'assets/treino-1.jpg', legenda: 'Foco em Membros Inferiores' },
-    { url: 'assets/treino-2.jpg', legenda: 'Treino Funcional Dinâmico' },
-    { url: 'assets/treino-3.jpg', legenda: 'Alta Intensidade na Musculação' },
-    { url: 'assets/treino-4.jpg', legenda: 'Correção de Postura e Biomecânica' },
-    { url: 'assets/treino-5.jpg', legenda: 'Definição e Performance' },
-    { url: 'assets/treino-6.jpg', legenda: 'Acompanhamento Presencial' }
+    { url: 'r3.jpg', legenda: 'Foco em Membros Inferiores' },
+    { url: 'r4.jpg', legenda: 'Treino Funcional Dinâmico' },
+    { url: 'r5.webp', legenda: 'Alta Intensidade na Musculação' },
+    { url: 'r6.jpg', legenda: 'Correção de Postura e Biomecânica' },
+    { url: 'r2.jpg', legenda: 'Definição e Performance' },
+    { url: 'r7.jpg', legenda: 'Acompanhamento Presencial' }
   ];
     
 }
